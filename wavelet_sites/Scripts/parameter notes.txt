@@ -1,0 +1,5 @@
+peak_thresh: 3.3
+hill_thresh: 1.0
+wavelet: coif4
+islands: 87.26%. 6,312 peaks
+11.28%, 183,081 hills
